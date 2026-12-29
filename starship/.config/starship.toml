@@ -1,0 +1,35 @@
+# Reproduit le thème par défaut d'Oh My Zsh (robbyrussell) :
+#   ➜  dossier git:(branche) ✗
+
+add_newline = false
+
+format = "$character$directory$git_branch$git_status "
+
+[character]
+success_symbol = "[➜ ](bold green)"
+error_symbol = "[➜ ](bold red)"
+
+[directory]
+style = "cyan"
+format = "[$path]($style)"
+truncation_length = 1
+truncate_to_repo = false
+
+[git_branch]
+symbol = ""
+style = "blue"
+format = '[ git:\(](blue)[$branch](bold red)[\)](blue)'
+
+[git_status]
+style = "yellow"
+format = "[$all_status](yellow)"
+modified = " ✗"
+staged = " ✗"
+untracked = " ✗"
+deleted = " ✗"
+renamed = " ✗"
+conflicted = " ✗"
+stashed = ""
+ahead = ""
+behind = ""
+diverged = ""

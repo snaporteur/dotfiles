@@ -1,0 +1,13 @@
+# Stow peut lier des dossiers entiers : ne jamais versionner l'historique,
+# les caches ou les fichiers générés par les applis.
+nushell/.config/nushell/*
+!nushell/.config/nushell/config.nu
+!nushell/.config/nushell/env.nu
+
+sublime-text/.config/sublime-text/*
+!sublime-text/.config/sublime-text/Packages/
+sublime-text/.config/sublime-text/Packages/*
+!sublime-text/.config/sublime-text/Packages/User/
+sublime-text/.config/sublime-text/Packages/User/*
+!sublime-text/.config/sublime-text/Packages/User/*.sublime-settings
+!sublime-text/.config/sublime-text/Packages/User/*.sublime-keymap

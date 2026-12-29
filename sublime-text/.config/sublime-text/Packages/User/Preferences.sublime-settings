@@ -1,0 +1,9 @@
+{
+    "font_size": 14,
+    "color_scheme": "Packages/gruvbox/gruvbox (Dark) (Hard).sublime-color-scheme",
+    "ignored_packages":
+    [
+		"Vintage",
+    ],
+    "index_files": true,
+}
