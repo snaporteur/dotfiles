@@ -6,7 +6,6 @@
 | `starship` | `~/.config/starship.toml` | `~/.config/starship.toml` | `%USERPROFILE%\.config\starship.toml` |
 | `nushell` | `~/.config/nushell` | `~/Library/Application Support/nushell` | `%APPDATA%\nushell` |
 | `sublime-text` | `~/.config/sublime-text/Packages/User` | `~/Library/Application Support/Sublime Text/Packages/User` | `%APPDATA%\Sublime Text\Packages\User` |
-| `hypr`, `waybar`, `zsh` | via Stow | – | – |
 
 ## Windows
 
